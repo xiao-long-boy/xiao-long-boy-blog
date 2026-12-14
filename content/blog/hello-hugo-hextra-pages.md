@@ -1,6 +1,6 @@
 ---
 title: "从零搭一个博客：Hugo + Hextra + GitHub Pages"
-date: 2026-12-15T01:00:00+08:00
+date: 2026-12-15T00:45:00+08:00
 draft: false
 tags:
   - Hugo

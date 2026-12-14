@@ -89,6 +89,8 @@ params:
     flexsearch:
       index: content
       tokenize: forward
+      # 使用本地托管的 flexsearch，避免构建时依赖 CDN
+      js: js/flexsearch.bundle.min.js
 
   # 每篇文章底部的「编辑此页」
   editURL:
