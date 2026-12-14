@@ -6,13 +6,14 @@ toc: false
 
 <div class="hx:mt-6 hx:mb-6">
 {{< hextra/hero-headline >}}
-  你好，我是 xiaolong&nbsp;<br class="hx:sm:block hx:hidden" />写代码，也写下过程
+  写代码，也写下过程
 {{< /hextra/hero-headline >}}
 </div>
 
 <div class="hx:mb-8">
 {{< hextra/hero-subtitle >}}
-  Java 后端 · Flutter 桌面 · AI 工具与 Agent&nbsp;<br class="hx:sm:block hx:hidden" />把踩过的坑和想明白的事记在这里
+  你好，我是 xiaolong —— Java 后端 · Flutter 桌面 · AI 工具与 Agent<br />
+  把踩过的坑和想明白的事记在这里
 {{< /hextra/hero-subtitle >}}
 </div>
 
@@ -46,5 +47,17 @@ toc: false
     subtitle="macOS 环境、代理、发布上线，以及翻车后怎么救回来。"
     link="/blog/"
     icon="terminal"
+  >}}
+  {{< hextra/feature-card
+    title="游戏与独立开发"
+    subtitle="Godot 原型、玩法设计、上架门槛，以及一个人做产品要算的账。"
+    link="/blog/"
+    icon="cube"
+  >}}
+  {{< hextra/feature-card
+    title="读书与杂记"
+    subtitle="技术书、行业观察，和那些不适合写成教程的想法。"
+    link="/blog/"
+    icon="book-open"
   >}}
 {{< /hextra/feature-grid >}}
